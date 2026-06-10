@@ -7,5 +7,6 @@ output/
 data/bioclim/
 # Files that were previously under Git LFS management
 data/bioclim_*.rds
+data/big_bioclim_*.RDS
 data/bv_t*.tif
 data/gadm*.rds
